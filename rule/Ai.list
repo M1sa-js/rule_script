@@ -1,2 +1,136 @@
-# third party - openrouter
-domain-suffix, openrouter.ai
+# > Ai general rules
+domain, api.statsig.com
+domain, browser-intake-datadoghq.com
+domain, static.cloudflareinsights.com
+domain-suffix, algolia.net
+domain-suffix, auth0.com
+domain-suffix, cloudflare.com
+domain-suffix, arkoselabs.com
+domain-suffix, statsigapi.net
+domain-suffix, featuregates.org
+domain-suffix, identrust.com
+domain-suffix, intercom.io
+domain-suffix, intercomcdn.com
+domain-suffix, launchdarkly.com
+domain-suffix, segment.io
+domain-suffix, amazonaws.com
+domain-suffix, wp.com
+domain-suffix, sentry.io
+domain-suffix, stripe.com
+
+# > Anthropic/Claude
+domain, cdn.usefathom.com
+domain-suffix, anthropic.com
+domain-suffix, claude.ai
+domain-suffix, claude.com
+domain-suffix, claudeusercontent.com
+
+# > Cursor
+domain-suffix, cursor.sh
+domain-suffix, cursor.com
+domain-suffix, cursor-cdn.com
+domain-suffix, cursorapi.com
+domain-suffix, cursorvm.com
+
+# > Dify AI
+domain-suffix, dify.ai
+
+# > Google AI (Gemini/Bard)
+domain, ai.google.dev
+domain, makersuite.google.com
+domain-suffix, gemini.google.com
+domain-suffix, apis.google.com
+domain-suffix, clients6.google.com
+domain-suffix, clients4.google.com
+domain-suffix, deepmind.com
+domain-suffix, deepmind.google
+domain-suffix, generativeai.google
+domain-suffix, colab.google.com
+domain-suffix, colab.research.google.com
+domain-suffix, developerprofiles.google.com
+domain-suffix, googleusercontent.com
+domain-suffix, googleapis.com
+domain-suffix, proactivebackend-pa.googleapis.com
+
+# > JetBrains AI
+domain-suffix, grazie.ai
+
+# > Meta
+domain-suffix, meta.ai
+domain-suffix, meta.com
+domain-suffix, atmeta.com
+domain-suffix, llamameta.net
+domain-suffix, llama.com
+
+# > Muse AI
+domain-suffix, muse.ai
+domain, production.museai.com
+domain, connect.facebook.net
+domain, meta-ohttp-config-prod.fastly-edge.com
+domain, meta-ohttp-relay-prod.fastly-edge.com
+domain-suffix, facebook.com
+domain-suffix, fbcdn.net
+
+# > Notebooklm
+domain-suffix, notebooklm.google.com
+domain-suffix, notebooklm.google
+
+# > Microsoft Copilot
+domain, api.msn.com
+domain, assets.msn.com
+domain, copilot.microsoft.com
+domain, gateway.bingviz.microsoft.net
+domain, gateway.bingviz.microsoftapp.net
+domain, in.appcenter.ms
+domain, location.microsoft.com
+domain, odc.officeapps.live.com
+domain, r.bing.com
+domain, self.events.data.microsoft.com
+domain, services.bingapis.com
+domain, sydney.bing.com
+domain, www.bing.com
+domain-suffix, api.microsoftapp.net
+domain-suffix, bing-shopping.microsoft-falcon.io
+domain-suffix, edgeservices.bing.com
+
+# > Midjourney
+domain-suffix, midjourney.com
+
+# > OpenAI/ChatGPT
+domain, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+domain, openaicomproductionae4b.blob.core.windows.net
+domain, production-openaicom-storage.azureedge.net
+domain-suffix, ai.com
+domain-suffix, chatgpt.com
+domain-suffix, livekit.cloud
+domain-suffix, oaistatic.com
+domain-suffix, oaiusercontent.com
+domain-suffix, openai.com
+domain-suffix, azureedge.net
+domain-suffix, imgix.net
+
+# > Perplexity
+domain, pplx-res.cloudinary.com
+domain-suffix, perplexity.ai
+domain-suffix, pplx.ai
+domain-suffix, perplexity.com
+
+# > Poe
+domain-suffix, poe.com
+domain-suffix, poecdn.net
+
+# > xAI/Grok
+domain-suffix, x.ai
+domain-suffix, grok.com
+
+# > Mistral AI
+domain-suffix, mistral.ai
+
+# > Hugging Face
+domain-suffix, huggingface.co
+domain-suffix, hf.co
+domain-suffix, hf.space
+
+# > Manus
+domain-suffix, manus.im
+domain-suffix, manuscdn.com
