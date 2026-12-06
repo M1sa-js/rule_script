@@ -1,0 +1,37 @@
+# > 盈透证券 (Interactive Brokers)
+# 短域名与相关信息域名
+domain-suffix, ibkr.com
+domain-suffix, ibkr.info
+domain-suffix, ibllc.com
+
+# 亚太地区短域名
+# domain-suffix, ibkr.com.cn
+domain-suffix, ibkr.com.hk
+domain-suffix, ibkr.com.sg
+domain-suffix, ibkr.com.au
+domain-suffix, ibkr.jp
+
+# 欧洲及其他地区短域名
+domain-suffix, ibkr.co.uk
+domain-suffix, ibkr.com.mx
+
+# 主域名及全拼域名
+domain-suffix, interactivebrokers.com
+
+# 亚太地区全拼域名
+domain-suffix, interactivebrokers.com.hk
+domain-suffix, interactivebrokers.com.au
+domain-suffix, interactivebrokers.co.jp
+domain-suffix, interactivebrokers.co.in
+domain-suffix, interactivebrokers.in
+
+# 欧洲及美洲地区全拼域名
+domain-suffix, interactivebrokers.co.uk
+domain-suffix, interactivebrokers.ca
+domain-suffix, interactivebrokers.eu
+domain-suffix, interactivebrokers.hu
+domain-suffix, interactivebrokers.ie
+
+# 兜底关键词匹配 (防止遗漏部分API或CDN节点)
+domain-keyword, interactivebrokers
+# domain-keyword, ibkr
