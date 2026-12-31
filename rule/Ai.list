@@ -52,6 +52,10 @@ domain-suffix, googleusercontent.com
 domain-suffix, googleapis.com
 domain-suffix, proactivebackend-pa.googleapis.com
 
+# > Google Flow
+domain, flow.google.com
+domain, labs.google
+
 # > JetBrains AI
 domain-suffix, grazie.ai
 
